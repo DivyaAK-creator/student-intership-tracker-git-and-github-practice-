@@ -1,0 +1,12 @@
+Company: Google
+Role: Software Engineering Intern
+Status: Applied
+
+Company: Microsoft
+Role: Software Engineering Intern
+Status: Interview
+
+Company: Amazon
+Role: Software Development Intern
+Status: Applied
+
