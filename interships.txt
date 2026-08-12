@@ -1,6 +1,6 @@
 Company: Google
 Role: Software Engineering Intern
-Status: Applied
+Status: Interview
 
 Company: Microsoft
 Role: Software Engineering Intern
