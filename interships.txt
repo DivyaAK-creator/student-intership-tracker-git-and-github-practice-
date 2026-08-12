@@ -10,3 +10,11 @@ Company: Amazon
 Role: Software Development Intern
 Status: Applied
 
+
+Company: Meta
+Role: Software Engineering Intern
+Status: Applied
+
+Company: NVIDIA
+Role: AI/ML Software Intern
+Status: Applied
